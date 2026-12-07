@@ -1,0 +1,10 @@
+# pandora's settings for this project, over the machine's config.toml.
+# Only these two tables are allowed here. Restart the container (pandora
+# rebuild) after changing them.
+
+[firewall]
+# Domains the firewall allows, besides GitHub, the image's and the machine's.
+allowlist = []
+
+# Env vars for pandora exec and the agents' commands, over the machine's.
+[remote_env]
